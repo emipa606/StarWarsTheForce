@@ -1,6 +1,6 @@
 ﻿using RimWorld;
 using Verse;
-using AbilityDef = AbilityUser.AbilityDef;
+using AbilityDef = StarWarsShared.AbilityUser.AbilityDef;
 
 namespace ProjectJedi;
 

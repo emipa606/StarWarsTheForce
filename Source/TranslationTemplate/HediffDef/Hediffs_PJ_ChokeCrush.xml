@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: crush -->
+  <PJ_ChokeCrush.label>crush</PJ_ChokeCrush.label>
+  <!-- EN: All too easy. -->
+  <PJ_ChokeCrush.description>All too easy.</PJ_ChokeCrush.description>
+  <!-- EN: scar -->
+  <PJ_ChokeCrush.comps.HediffComp_GetsPermanent.permanentLabel>scar</PJ_ChokeCrush.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: {0} in the {1} -->
+  <PJ_ChokeCrush.labelNounPretty>{0} in the {1}</PJ_ChokeCrush.labelNounPretty>
+</LanguageData>

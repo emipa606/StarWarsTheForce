@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: force choke -->
+  <PForceChoke.label>force choke</PForceChoke.label>
+  <!-- EN: force choke -->
+  <PForceChokeThree.label>force choke</PForceChokeThree.label>
+  <!-- EN: force choke -->
+  <PForceChokeTwo.label>force choke</PForceChokeTwo.label>
+  <!-- EN: force lightning -->
+  <PForceLightningProj.label>force lightning</PForceLightningProj.label>
+  <!-- EN: force rage -->
+  <PForceRage.label>force rage</PForceRage.label>
+  <!-- EN: force drain -->
+  <PJ_PForceDrain.label>force drain</PJ_PForceDrain.label>
+  <!-- EN: force storm -->
+  <PJ_PForceStormProj.label>force storm</PJ_PForceStormProj.label>
+</LanguageData>

@@ -1,5 +1,5 @@
 ﻿using System.Text;
-using AbilityUser;
+using StarWarsShared.AbilityUser;
 using Verse;
 
 namespace ProjectJedi;

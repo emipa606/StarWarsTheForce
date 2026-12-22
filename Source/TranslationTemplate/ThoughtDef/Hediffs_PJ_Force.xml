@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Mind Trick -->
+  <PJ_MindtrickThought.stages.Mind_Trick.label>Mind Trick</PJ_MindtrickThought.stages.Mind_Trick.label>
+  <!-- EN: The force can have a strong effect on the weak minded.\n\n(Star Wars - The Force) -->
+  <PJ_MindtrickThought.stages.Mind_Trick.description>The force can have a strong effect on the weak minded.
+
+(Star Wars - The Force)</PJ_MindtrickThought.stages.Mind_Trick.description>
+  <!-- EN: Force Rage -->
+  <PJ_RageThought.stages.Force_Rage.label>Force Rage</PJ_RageThought.stages.Force_Rage.label>
+  <!-- EN: The force can have a strong effect on the weak minded. This discipline drives the target into an insensate rage.\n\n(Star Wars - The Force) -->
+  <PJ_RageThought.stages.Force_Rage.description>The force can have a strong effect on the weak minded. This discipline drives the target into an insensate rage.
+
+(Star Wars - The Force)</PJ_RageThought.stages.Force_Rage.description>
+</LanguageData>

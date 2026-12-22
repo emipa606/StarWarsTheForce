@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: pulled with the force -->
+  <PJ_ThoughtPull.stages.pulled_with_the_force.label>pulled with the force</PJ_ThoughtPull.stages.pulled_with_the_force.label>
+  <!-- EN: Hey! Don't push me around!\n\n(Star Wars - The Force) -->
+  <PJ_ThoughtPull.stages.pulled_with_the_force.description>Hey! Don't push me around!
+
+(Star Wars - The Force)</PJ_ThoughtPull.stages.pulled_with_the_force.description>
+  <!-- EN: pushed with the force -->
+  <PJ_ThoughtPush.stages.pushed_with_the_force.label>pushed with the force</PJ_ThoughtPush.stages.pushed_with_the_force.label>
+  <!-- EN: Hey! Don't push me around!\n\n(Star Wars - The Force) -->
+  <PJ_ThoughtPush.stages.pushed_with_the_force.description>Hey! Don't push me around!
+
+(Star Wars - The Force)</PJ_ThoughtPush.stages.pushed_with_the_force.description>
+</LanguageData>

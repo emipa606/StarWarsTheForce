@@ -1,43 +1,23 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <OutputPath>..\..\1.6\Assemblies</OutputPath>
-    <TargetFramework>net48</TargetFramework>
-    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <OutputPath>..\..\1.7\Assemblies</OutputPath>
+    <TargetFramework>net10.0</TargetFramework>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <DebugType>None</DebugType>
     <LangVersion>latest</LangVersion>
-    <FileVersion>1.6.4</FileVersion>
-  </PropertyGroup>
+  <FileVersion>1.7.0</FileVersion><GenerateDependencyFile>false</GenerateDependencyFile><AssemblyVersion>1.7</AssemblyVersion><Product>Star Wars - The Force (Continued)</Product><Copyright>© Xen and Jecrell 2026 - MIT License</Copyright><Nullable>warnings</Nullable></PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Krafs.Rimworld.Ref">
-      <Version>1.6.4566</Version>
+      <Version>*</Version>
       <ExcludeAssets>runtime</ExcludeAssets>
       <IncludeAssets>compile; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Lib.Harmony">
-      <Version>2.4.1</Version>
+      <Version>3.0.0-rc.11</Version>
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
     <PackageReference Include="Mlie_Rimworld_VersionFromManifest" Version="*" />
-    <Reference Include="SWSaber">
-      <HintPath>..\..\..\StarWarsFullyFunctionalLightsabers\1.6\Assemblies\SWSaber.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="AbilityUser">
-      <HintPath>..\..\..\..\..\..\workshop\content\294100\3524247750\1.6\Assemblies\AbilityUser.dll</HintPath>
-      <CopyLocal>False</CopyLocal>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="CompSlotLoadable">
-      <HintPath>..\..\..\..\..\..\workshop\content\294100\3524247750\1.6\Assemblies\CompSlotLoadable.dll</HintPath>
-      <CopyLocal>False</CopyLocal>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="CompActivatableEffect">
-      <HintPath>..\..\..\..\..\..\workshop\content\294100\3524247750\1.6\Assemblies\CompActivatableEffect.dll</HintPath>
-      <CopyLocal>False</CopyLocal>
-      <Private>false</Private>
-    </Reference>
+    <ProjectReference Include="..\StarWarsShared\StarWarsShared.csproj" />
   </ItemGroup>
-</Project>
+<Target Name="KillRimWorld" BeforeTargets="Clean;Build" Condition="'$(SkipKillRimWorld)' != 'true'"><Exec Command="taskkill.exe /F /IM RimWorld.exe /T &gt;nul 2&gt;&amp;1" IgnoreExitCode="true" /></Target></Project>

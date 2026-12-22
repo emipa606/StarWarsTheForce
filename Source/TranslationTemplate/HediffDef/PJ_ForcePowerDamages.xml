@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: force burn -->
+  <PJ_ForceBurn.label>force burn</PJ_ForceBurn.label>
+  <!-- EN: a force-burn wound -->
+  <PJ_ForceBurn.description>a force-burn wound</PJ_ForceBurn.description>
+  <!-- EN: scar -->
+  <PJ_ForceBurn.comps.HediffComp_GetsPermanent.permanentLabel>scar</PJ_ForceBurn.comps.HediffComp_GetsPermanent.permanentLabel>
+  <!-- EN: a force burn wound -->
+  <PJ_ForceBurn.labelNoun>a force burn wound</PJ_ForceBurn.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <PJ_ForceBurn.labelNounPretty>{0} in the {1}</PJ_ForceBurn.labelNounPretty>
+</LanguageData>

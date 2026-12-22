@@ -8,6 +8,8 @@ namespace ProjectJedi;
 public class ForceData : IExposable
 {
     private readonly bool initialized = false;
+
+    public bool TabResolved = false;
     private int abilityPoints;
 
     private float alignment = 0.5f;
@@ -19,8 +21,6 @@ public class ForceData : IExposable
     private List<ForcePower> powersLight;
 
     private List<ForceSkill> skills;
-
-    public bool TabResolved = false;
     private int ticksAffiliation;
     private int ticksUntilMeditate;
     private int ticksUntilXPGain = -1;

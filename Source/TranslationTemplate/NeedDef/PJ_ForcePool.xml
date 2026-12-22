@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: force pool -->
+  <PJ_ForcePool.label>force pool</PJ_ForcePool.label>
+  <!-- EN: Colonist's Current force pool level\n\n(Star Wars - The Force) -->
+  <PJ_ForcePool.description>Colonist's Current force pool level
+
+(Star Wars - The Force)</PJ_ForcePool.description>
+</LanguageData>

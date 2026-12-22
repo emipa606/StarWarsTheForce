@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Meditation pad (Jedi) -->
+  <PJ_ForceMedPadJ.label>Meditation pad (Jedi)</PJ_ForceMedPadJ.label>
+  <!-- EN: A comfortable pad to sit for meditation. Also works as a normal chair.\n\n(Star Wars - The Force) -->
+  <PJ_ForceMedPadJ.description>A comfortable pad to sit for meditation. Also works as a normal chair.
+
+(Star Wars - The Force)</PJ_ForceMedPadJ.description>
+  <!-- EN: Meditation pad (Sith) -->
+  <PJ_ForceMedPadS.label>Meditation pad (Sith)</PJ_ForceMedPadS.label>
+  <!-- EN: A comfortable pad to sit for meditation. Also works as a normal chair.\n\n(Star Wars - The Force) -->
+  <PJ_ForceMedPadS.description>A comfortable pad to sit for meditation. Also works as a normal chair.
+
+(Star Wars - The Force)</PJ_ForceMedPadS.description>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: ghostly gladius -->
+  <PJ_MeleeWeapon_ForceGladius.label>ghostly gladius</PJ_MeleeWeapon_ForceGladius.label>
+  <!-- EN: An ethereal short sword of ancient design. Good for stabbing or slashing.\n\n(Star Wars - The Force) -->
+  <PJ_MeleeWeapon_ForceGladius.description>An ethereal short sword of ancient design. Good for stabbing or slashing.
+
+(Star Wars - The Force)</PJ_MeleeWeapon_ForceGladius.description>
+  <!-- EN: handle -->
+  <PJ_MeleeWeapon_ForceGladius.tools.handle.label>handle</PJ_MeleeWeapon_ForceGladius.tools.handle.label>
+  <!-- EN: point -->
+  <PJ_MeleeWeapon_ForceGladius.tools.point.label>point</PJ_MeleeWeapon_ForceGladius.tools.point.label>
+  <!-- EN: edge -->
+  <PJ_MeleeWeapon_ForceGladius.tools.edge.label>edge</PJ_MeleeWeapon_ForceGladius.tools.edge.label>
+</LanguageData>

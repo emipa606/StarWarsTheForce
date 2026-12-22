@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: flying object -->
+  <PJ_PFlyingObject.label>flying object</PJ_PFlyingObject.label>
+  <!-- EN: flying object -->
+  <PJ_PFlyingObject_Equipable.label>flying object</PJ_PFlyingObject_Equipable.label>
+  <!-- EN: force pull -->
+  <PJ_PForcePull.label>force pull</PJ_PForcePull.label>
+  <!-- EN: force push -->
+  <PJ_PForcePush.label>force push</PJ_PForcePush.label>
+  <!-- EN: force speed -->
+  <PJ_PForceSpeed.label>force speed</PJ_PForceSpeed.label>
+</LanguageData>

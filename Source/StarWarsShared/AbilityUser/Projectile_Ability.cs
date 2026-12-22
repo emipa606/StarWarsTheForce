@@ -1,0 +1,86 @@
+﻿using UnityEngine;
+using Verse;
+
+namespace StarWarsShared.AbilityUser;
+
+public class Projectile_Ability : Projectile_AbilityBase
+{
+    public int TicksToImpact => ticksToImpact;
+
+    public Vector3 ProjectileDrawPos
+    {
+        get
+        {
+            if (selectedTarget != null)
+            {
+                return selectedTarget.DrawPos;
+            }
+
+            return targetVec != default ? targetVec : ExactPosition;
+        }
+    }
+
+    /// <summary>
+    ///     Previously was Draw in 1.4, now it is DrawAt
+    /// </summary>
+    protected override void DrawAt(Vector3 drawLoc, bool flip = false)
+    {
+        if (selectedTarget != null || targetVec != default)
+        {
+            var drawPos = ProjectileDrawPos;
+            drawPos.y = 3;
+            var s = new Vector3(2.5f, 1f, 2.5f);
+            var matrix = Matrix4x4.TRS(drawPos, Quaternion.AngleAxis(0f, Vector3.up), s);
+            Graphics.DrawMesh(MeshPool.plane10, matrix, Graphic.MatSingle, 0);
+        }
+        else
+        {
+            Graphics.DrawMesh(MeshPool.plane10, DrawPos, ExactRotation, def.DrawMatSingle, 0);
+        }
+
+        Comps_PostDraw();
+    }
+
+    public override void Impact_Override(Thing hitThing)
+    {
+        base.Impact_Override(hitThing);
+        if (hitThing == null)
+        {
+            return;
+        }
+
+        var dinfo = new DamageInfo(def.projectile.damageDef, def.projectile.GetDamageAmount(launcher),
+            def.projectile.GetArmorPenetration(launcher), ExactRotation.eulerAngles.y,
+            launcher, weapon: equipmentDef);
+        //Log.Message($"Projectile_Ability.Impact_Override({this}, {hitThing}) dinfo={dinfo}");
+        hitThing.TakeDamage(dinfo);
+        PostImpactEffects(hitThing);
+    }
+
+    public virtual void PostImpactEffects(Thing hitThing)
+    {
+    }
+
+    public virtual bool IsInIgnoreHediffList(Hediff hediff)
+    {
+        if (hediff?.def == null)
+        {
+            return false;
+        }
+
+        foreach (var abilityUser in Caster.GetCompAbilityUsers())
+        {
+            if (abilityUser.IgnoredHediffs() == null)
+            {
+                continue;
+            }
+
+            if (abilityUser.IgnoredHediffs().Contains(hediff.def))
+            {
+                return true;
+            }
+        }
+
+        return false;
+    }
+}

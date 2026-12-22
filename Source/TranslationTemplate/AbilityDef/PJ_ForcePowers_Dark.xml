@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Choke (Adept) -->
+  <PJ_ForceChoke_Adept.label>Force Choke (Adept)</PJ_ForceChoke_Adept.label>
+  <!-- EN: Choke the life from your enemies.\n\n(Star Wars - The Force) -->
+  <PJ_ForceChoke_Adept.description>Choke the life from your enemies.
+
+(Star Wars - The Force)</PJ_ForceChoke_Adept.description>
+  <!-- EN: Force Choke -->
+  <PJ_ForceChoke_Apprentice.label>Force Choke</PJ_ForceChoke_Apprentice.label>
+  <!-- EN: Choke the life from your enemies.\n\n(Star Wars - The Force) -->
+  <PJ_ForceChoke_Apprentice.description>Choke the life from your enemies.
+
+(Star Wars - The Force)</PJ_ForceChoke_Apprentice.description>
+  <!-- EN: Force Choke (Master) -->
+  <PJ_ForceChoke_Master.label>Force Choke (Master)</PJ_ForceChoke_Master.label>
+  <!-- EN: Choke the life from your enemies.\n\n(Star Wars - The Force) -->
+  <PJ_ForceChoke_Master.description>Choke the life from your enemies.
+
+(Star Wars - The Force)</PJ_ForceChoke_Master.description>
+  <!-- EN: Force Drain (Adept) -->
+  <PJ_ForceDrain_Adept.label>Force Drain (Adept)</PJ_ForceDrain_Adept.label>
+  <!-- EN: Drain another entity of lifeforce.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDrain_Adept.description>Drain another entity of lifeforce.
+
+(Star Wars - The Force)</PJ_ForceDrain_Adept.description>
+  <!-- EN: Force Drain -->
+  <PJ_ForceDrain_Apprentice.label>Force Drain</PJ_ForceDrain_Apprentice.label>
+  <!-- EN: Drain another entity of lifeforce.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDrain_Apprentice.description>Drain another entity of lifeforce.
+
+(Star Wars - The Force)</PJ_ForceDrain_Apprentice.description>
+  <!-- EN: Force Drain (Master) -->
+  <PJ_ForceDrain_Master.label>Force Drain (Master)</PJ_ForceDrain_Master.label>
+  <!-- EN: Drain another entity of lifeforce.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDrain_Master.description>Drain another entity of lifeforce.
+
+(Star Wars - The Force)</PJ_ForceDrain_Master.description>
+  <!-- EN: Force Lightning (Adept) -->
+  <PJ_ForceLightning_Adept.label>Force Lightning (Adept)</PJ_ForceLightning_Adept.label>
+  <!-- EN: Lash out with pure dark side energy.\n\n(Star Wars - The Force) -->
+  <PJ_ForceLightning_Adept.description>Lash out with pure dark side energy.
+
+(Star Wars - The Force)</PJ_ForceLightning_Adept.description>
+  <!-- EN: Force Lightning -->
+  <PJ_ForceLightning_Apprentice.label>Force Lightning</PJ_ForceLightning_Apprentice.label>
+  <!-- EN: Lash out with pure dark side energy.\n\n(Star Wars - The Force) -->
+  <PJ_ForceLightning_Apprentice.description>Lash out with pure dark side energy.
+
+(Star Wars - The Force)</PJ_ForceLightning_Apprentice.description>
+  <!-- EN: Force Lightning (Master) -->
+  <PJ_ForceLightning_Master.label>Force Lightning (Master)</PJ_ForceLightning_Master.label>
+  <!-- EN: Lash out with pure dark side energy.\n\n(Star Wars - The Force) -->
+  <PJ_ForceLightning_Master.description>Lash out with pure dark side energy.
+
+(Star Wars - The Force)</PJ_ForceLightning_Master.description>
+  <!-- EN: Force Rage (Adept) -->
+  <PJ_ForceRage_Adept.label>Force Rage (Adept)</PJ_ForceRage_Adept.label>
+  <!-- EN: Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.\n\n(Star Wars - The Force) -->
+  <PJ_ForceRage_Adept.description>Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.
+
+(Star Wars - The Force)</PJ_ForceRage_Adept.description>
+  <!-- EN: Force Rage -->
+  <PJ_ForceRage_Apprentice.label>Force Rage</PJ_ForceRage_Apprentice.label>
+  <!-- EN: Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.\n\n(Star Wars - The Force) -->
+  <PJ_ForceRage_Apprentice.description>Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.
+
+(Star Wars - The Force)</PJ_ForceRage_Apprentice.description>
+  <!-- EN: Force Rage (Master) -->
+  <PJ_ForceRage_Master.label>Force Rage (Master)</PJ_ForceRage_Master.label>
+  <!-- EN: Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.\n\n(Star Wars - The Force) -->
+  <PJ_ForceRage_Master.description>Enrage an enemy using the Dark Side of the force, causing them to attack anything they see in a blind fury.
+
+(Star Wars - The Force)</PJ_ForceRage_Master.description>
+  <!-- EN: Force Storm (Adept) -->
+  <PJ_ForceStorm_Adept.label>Force Storm (Adept)</PJ_ForceStorm_Adept.label>
+  <!-- EN: Lash out with pure dark side energy at an area, causing great damage.\n\n(Star Wars - The Force) -->
+  <PJ_ForceStorm_Adept.description>Lash out with pure dark side energy at an area, causing great damage.
+
+(Star Wars - The Force)</PJ_ForceStorm_Adept.description>
+  <!-- EN: Force Storm -->
+  <PJ_ForceStorm_Apprentice.label>Force Storm</PJ_ForceStorm_Apprentice.label>
+  <!-- EN: Lash out with pure dark side energy at an area, causing great damage.\n\n(Star Wars - The Force) -->
+  <PJ_ForceStorm_Apprentice.description>Lash out with pure dark side energy at an area, causing great damage.
+
+(Star Wars - The Force)</PJ_ForceStorm_Apprentice.description>
+  <!-- EN: Force Storm (Master) -->
+  <PJ_ForceStorm_Master.label>Force Storm (Master)</PJ_ForceStorm_Master.label>
+  <!-- EN: Lash out with pure dark side energy at an area, causing great damage.\n\n(Star Wars - The Force) -->
+  <PJ_ForceStorm_Master.description>Lash out with pure dark side energy at an area, causing great damage.
+
+(Star Wars - The Force)</PJ_ForceStorm_Master.description>
+</LanguageData>

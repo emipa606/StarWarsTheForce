@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Star Wars : Force Alignment -->
+  <PJ_TutorForceAlignment.label>Star Wars : Force Alignment</PJ_TutorForceAlignment.label>
+  <!-- EN: Low level force powers can be used by both dark and light sides of the force. Penultimate powers are restricted for pure dark or pure light force wielders. -->
+  <PJ_TutorForceAlignment.helpText>Low level force powers can be used by both dark and light sides of the force. Penultimate powers are restricted for pure dark or pure light force wielders.</PJ_TutorForceAlignment.helpText>
+  <!-- EN: Star Wars : Force Sensitive -->
+  <PJ_TutorForceSensitive.label>Star Wars : Force Sensitive</PJ_TutorForceSensitive.label>
+  <!-- EN: When your colony has a character with the force sensitive trait, after a few days working they will eventually discover their force powers. More information about Force powers can be found in the Force tab. -->
+  <PJ_TutorForceSensitive.helpText>When your colony has a character with the force sensitive trait, after a few days working they will eventually discover their force powers. More information about Force powers can be found in the Force tab.</PJ_TutorForceSensitive.helpText>
+  <!-- EN: Star Wars : Force Levels -->
+  <PJ_TutorForceXP.label>Star Wars : Force Levels</PJ_TutorForceXP.label>
+  <!-- EN: Force Powers can be leveled up over time as characters spend time working to help the colony. The speed of how force levels are gained as characters work on the colony can be adjusted in the Mod Settings menu. As a force user becomes stronger, so too do the threats that the storyteller will throw at your colony. This can be changed in the Mod Settings menu by setting the multiplier to 1. -->
+  <PJ_TutorForceXP.helpText>Force Powers can be leveled up over time as characters spend time working to help the colony. The speed of how force levels are gained as characters work on the colony can be adjusted in the Mod Settings menu. As a force user becomes stronger, so too do the threats that the storyteller will throw at your colony. This can be changed in the Mod Settings menu by setting the multiplier to 1.</PJ_TutorForceXP.helpText>
+</LanguageData>

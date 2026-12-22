@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: pull -->
+  <PJ_DForcePull.label>pull</PJ_DForcePull.label>
+  <!-- EN: {0} has been killed. -->
+  <PJ_DForcePull.deathMessage>{0} has been killed.</PJ_DForcePull.deathMessage>
+  <!-- EN: push -->
+  <PJ_DForcePush.label>push</PJ_DForcePush.label>
+  <!-- EN: {0} has been killed. -->
+  <PJ_DForcePush.deathMessage>{0} has been killed.</PJ_DForcePush.deathMessage>
+  <!-- EN: choke -->
+  <PJ_FChoke.label>choke</PJ_FChoke.label>
+  <!-- EN: {0} has succumbed to the power of the dark side. -->
+  <PJ_FChoke.deathMessage>{0} has succumbed to the power of the dark side.</PJ_FChoke.deathMessage>
+  <!-- EN: force drain -->
+  <PJ_FDrainDamage.label>force drain</PJ_FDrainDamage.label>
+  <!-- EN: {0} has succumbed to the power of the dark side. -->
+  <PJ_FDrainDamage.deathMessage>{0} has succumbed to the power of the dark side.</PJ_FDrainDamage.deathMessage>
+  <!-- EN: lightning -->
+  <PJ_FLightning.label>lightning</PJ_FLightning.label>
+  <!-- EN: {0} has succumbed to the power of the dark side. -->
+  <PJ_FLightning.deathMessage>{0} has succumbed to the power of the dark side.</PJ_FLightning.deathMessage>
+  <!-- EN: force heal -->
+  <PJ_ForceHealDamage.label>force heal</PJ_ForceHealDamage.label>
+  <!-- EN: {0} has been killed. -->
+  <PJ_ForceHealDamage.deathMessage>{0} has been killed.</PJ_ForceHealDamage.deathMessage>
+  <!-- EN: Force storm -->
+  <PJ_FStorm.label>Force storm</PJ_FStorm.label>
+  <!-- EN: {0} was caught in a force storm. -->
+  <PJ_FStorm.deathMessage>{0} was caught in a force storm.</PJ_FStorm.deathMessage>
+  <!-- EN: Mind trick -->
+  <PJ_MindTrickDam.label>Mind trick</PJ_MindTrickDam.label>
+  <!-- EN: {0} has succumbed to mental force damage. -->
+  <PJ_MindTrickDam.deathMessage>{0} has succumbed to mental force damage.</PJ_MindTrickDam.deathMessage>
+  <!-- EN: Force Rage -->
+  <PJ_RageDam.label>Force Rage</PJ_RageDam.label>
+  <!-- EN: {0} has succumbed to mental force damage. -->
+  <PJ_RageDam.deathMessage>{0} has succumbed to mental force damage.</PJ_RageDam.deathMessage>
+</LanguageData>

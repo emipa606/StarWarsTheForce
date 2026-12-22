@@ -45,7 +45,7 @@ public class HediffComp_Shield : HediffComp
 
     public string Label => Def.label;
 
-    private float EnergyGainPerTick => 0.13f / 60f;
+    private static float EnergyGainPerTick => 0.13f / 60f;
 
     public float Energy => energy;
 
@@ -86,20 +86,27 @@ public class HediffComp_Shield : HediffComp
             return;
         }
 
-        if (ShieldState == ShieldState.Resetting)
+        switch (ShieldState)
         {
-            ticksToReset--;
-            if (ticksToReset <= 0)
+            case ShieldState.Resetting:
             {
-                reset();
+                ticksToReset--;
+                if (ticksToReset <= 0)
+                {
+                    reset();
+                }
+
+                break;
             }
-        }
-        else if (ShieldState == ShieldState.Active)
-        {
-            energy += EnergyGainPerTick;
-            if (energy > EnergyMax)
+            case ShieldState.Active:
             {
-                energy = EnergyMax;
+                energy += EnergyGainPerTick;
+                if (energy > EnergyMax)
+                {
+                    energy = EnergyMax;
+                }
+
+                break;
             }
         }
     }

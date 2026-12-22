@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Asphyxia -->
+  <PJ_NoAir.label>Asphyxia</PJ_NoAir.label>
+  <!-- EN: I find your lack of faith disturbing. -->
+  <PJ_NoAir.description>I find your lack of faith disturbing.</PJ_NoAir.description>
+  <!-- EN: asphyxia -->
+  <PJ_NoAir.labelNoun>asphyxia</PJ_NoAir.labelNoun>
+  <!-- EN: coughing -->
+  <PJ_NoAir.stages.coughing-0.label>coughing</PJ_NoAir.stages.coughing-0.label>
+  <!-- EN: coughing -->
+  <PJ_NoAir.stages.coughing-1.label>coughing</PJ_NoAir.stages.coughing-1.label>
+  <!-- EN: gasping -->
+  <PJ_NoAir.stages.gasping.label>gasping</PJ_NoAir.stages.gasping.label>
+  <!-- EN: choking -->
+  <PJ_NoAir.stages.choking.label>choking</PJ_NoAir.stages.choking.label>
+  <!-- EN: suffocating -->
+  <PJ_NoAir.stages.suffocating.label>suffocating</PJ_NoAir.stages.suffocating.label>
+</LanguageData>

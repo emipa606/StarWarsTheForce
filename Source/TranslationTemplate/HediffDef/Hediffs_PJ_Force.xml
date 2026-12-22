@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Defense -->
+  <PJ_ForceDefenseHediff.label>Force Defense</PJ_ForceDefenseHediff.label>
+  <!-- EN: Let go of your conscious self, and act on instinct. -->
+  <PJ_ForceDefenseHediff.description>Let go of your conscious self, and act on instinct.</PJ_ForceDefenseHediff.description>
+  <!-- EN: Force Speed -->
+  <PJ_ForceSpeedHediff_One.label>Force Speed</PJ_ForceSpeedHediff_One.label>
+  <!-- EN: The force can allow a user to move with great speed. -->
+  <PJ_ForceSpeedHediff_One.description>The force can allow a user to move with great speed.</PJ_ForceSpeedHediff_One.description>
+  <!-- EN: Force Speed -->
+  <PJ_ForceSpeedHediff_Three.label>Force Speed</PJ_ForceSpeedHediff_Three.label>
+  <!-- EN: The force can allow a user to move with great speed. -->
+  <PJ_ForceSpeedHediff_Three.description>The force can allow a user to move with great speed.</PJ_ForceSpeedHediff_Three.description>
+  <!-- EN: Force Speed -->
+  <PJ_ForceSpeedHediff_Two.label>Force Speed</PJ_ForceSpeedHediff_Two.label>
+  <!-- EN: The force can allow a user to move with great speed. -->
+  <PJ_ForceSpeedHediff_Two.description>The force can allow a user to move with great speed.</PJ_ForceSpeedHediff_Two.description>
+  <!-- EN: Mind Trick -->
+  <PJ_MindTrick.label>Mind Trick</PJ_MindTrick.label>
+  <!-- EN: The force can have a strong influence on the weak-minded. -->
+  <PJ_MindTrick.description>The force can have a strong influence on the weak-minded.</PJ_MindTrick.description>
+  <!-- EN: Force Rage -->
+  <PJ_Rage.label>Force Rage</PJ_Rage.label>
+  <!-- EN: The dark side of the force can send person into a berzerker fury. -->
+  <PJ_Rage.description>The dark side of the force can send person into a berzerker fury.</PJ_Rage.description>
+</LanguageData>

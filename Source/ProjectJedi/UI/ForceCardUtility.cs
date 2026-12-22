@@ -36,7 +36,6 @@ public class ForceCardUtility
     private const float PowersColumnWidth = 123f;
 
     // RimWorld.CharacterCardUtility
-    private static Vector2 forceCardSize;
 
     public static float ColumnSize = 245f;
 
@@ -50,19 +49,19 @@ public class ForceCardUtility
     {
         get
         {
-            if (forceCardSize != default)
+            if (field != default)
             {
-                return forceCardSize;
+                return field;
             }
 
-            forceCardSize = new Vector2(395f, 536f);
+            field = new Vector2(395f, 536f);
             if (LanguageDatabase.activeLanguage ==
                 LanguageDatabase.AllLoadedLanguages.FirstOrDefault(x => x.folderName == "German"))
             {
-                forceCardSize = new Vector2(470f, 536f);
+                field = new Vector2(470f, 536f);
             }
 
-            return forceCardSize;
+            return field;
         }
     }
 
@@ -382,7 +381,7 @@ public class ForceCardUtility
 
         foreach (var skill in compForce.ForceData.Skills)
         {
-            var unused = new Rect(inRect.x, currentYOffset, inRect.width, TextSize);
+            _ = new Rect(inRect.x, currentYOffset, inRect.width, TextSize);
             var lightsaberOffenseLabel = new Rect(inRect.x, currentYOffset, skillsTextWidth, TextSize);
             Widgets.Label(lightsaberOffenseLabel, skill.label.Translate());
 

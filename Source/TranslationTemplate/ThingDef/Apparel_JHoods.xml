@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Custom Hood -->
+  <PJ_CustomHood.label>Custom Hood</PJ_CustomHood.label>
+  <!-- EN: A customized hood for Jedi or Sith.\n\n(Star Wars - The Force) -->
+  <PJ_CustomHood.description>A customized hood for Jedi or Sith.
+
+(Star Wars - The Force)</PJ_CustomHood.description>
+  <!-- EN: Jedi Hood -->
+  <PJ_JediHood.label>Jedi Hood</PJ_JediHood.label>
+  <!-- EN: The humble hood worn by Jedi.\n\n(Star Wars - The Force) -->
+  <PJ_JediHood.description>The humble hood worn by Jedi.
+
+(Star Wars - The Force)</PJ_JediHood.description>
+  <!-- EN: Sith Hood -->
+  <PJ_SithHood.label>Sith Hood</PJ_SithHood.label>
+  <!-- EN: The ominous hood worn by Sith.\n\n(Star Wars - The Force) -->
+  <PJ_SithHood.description>The ominous hood worn by Sith.
+
+(Star Wars - The Force)</PJ_SithHood.description>
+</LanguageData>

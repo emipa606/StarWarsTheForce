@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using AbilityUser;
 using RimWorld;
+using StarWarsShared.AbilityUser;
 using Verse;
 using Verse.Sound;
 
@@ -199,7 +199,7 @@ public class CompForceUser : CompAbilityUser
             return;
         }
 
-        var unused = new List<ForceAbility>();
+        _ = new List<ForceAbility>();
         if (ForceData == null || !ForceData.Powers.Any())
         {
             return;
@@ -528,7 +528,7 @@ public class CompForceUser : CompAbilityUser
             return;
         }
 
-        if (inspectTabBases!.FirstOrDefault(x => x is ITab_Pawn_Force) != null)
+        if (inspectTabBases.FirstOrDefault(x => x is ITab_Pawn_Force) != null)
         {
             return;
         }

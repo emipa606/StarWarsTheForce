@@ -5,22 +5,26 @@
   <author>Xen and Jecrell</author>
   <url>https://github.com/emipa606/StarWarsTheForce</url>
   <supportedVersions>
-    <li>1.6</li>
+    <li>1.7</li>
   </supportedVersions>
   <modDependencies>
     <li>
-      <packageId>jecrell.jecstools</packageId>
-      <displayName>JecsTools</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
     </li>
   </modDependencies>
   <loadAfter>
-    <li>jecrell.jecstools</li>
+    <li>brrainz.harmony</li>
   </loadAfter>
   <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Xen and Jecrells mod https://steamcommunity.com/sharedfiles/filedetails/?id=918226861
 
-[b]RimWorld 1.6 added improved support for [url=https://github.com/emipa606/AssetBuilder/blob/main/README.md]Asset Bundles[/url] but to be able to use these the previous versions will not be included in this release.[/b].
+[b]The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance[/b].
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the previous version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539405590]here[/url].
+
+- The mod no longer requires JecsTools
 
 [img]https://img.litet.net/logos/Notice.png[/img]
 
@@ -89,9 +93,6 @@ Jedi Master Ailan, Shane Malley, Dakota Pohlman, Falloutmonk, Slick Liquid, Thom
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
-[/list] 
-
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539405590][img]https://img.shields.io/github/v/release/emipa606/StarWarsTheForce?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  rpg,  leveling
-</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.3</modVersion>
+[/list]  | leveling, rpg</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
 </ModMetaData>

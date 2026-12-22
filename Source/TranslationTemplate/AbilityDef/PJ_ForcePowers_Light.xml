@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Defense (Adept) -->
+  <PJ_ForceDefense_Adept.label>Force Defense (Adept)</PJ_ForceDefense_Adept.label>
+  <!-- EN: Protects the caster from harm for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDefense_Adept.description>Protects the caster from harm for a short time.
+
+(Star Wars - The Force)</PJ_ForceDefense_Adept.description>
+  <!-- EN: Force Defense -->
+  <PJ_ForceDefense_Apprentice.label>Force Defense</PJ_ForceDefense_Apprentice.label>
+  <!-- EN: Protects the caster from harm for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDefense_Apprentice.description>Protects the caster from harm for a short time.
+
+(Star Wars - The Force)</PJ_ForceDefense_Apprentice.description>
+  <!-- EN: Force Defense (Master) -->
+  <PJ_ForceDefense_Master.label>Force Defense (Master)</PJ_ForceDefense_Master.label>
+  <!-- EN: Protects the caster from harm for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceDefense_Master.description>Protects the caster from harm for a short time.
+
+(Star Wars - The Force)</PJ_ForceDefense_Master.description>
+  <!-- EN: Force Ghost (Adept) -->
+  <PJ_ForceGhost_Adept.label>Force Ghost (Adept)</PJ_ForceGhost_Adept.label>
+  <!-- EN: Summon a ghost of ages past to aid you for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceGhost_Adept.description>Summon a ghost of ages past to aid you for a short time.
+
+(Star Wars - The Force)</PJ_ForceGhost_Adept.description>
+  <!-- EN: Force Ghost -->
+  <PJ_ForceGhost_Apprentice.label>Force Ghost</PJ_ForceGhost_Apprentice.label>
+  <!-- EN: Summon a ghost of ages past to aid you for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceGhost_Apprentice.description>Summon a ghost of ages past to aid you for a short time.
+
+(Star Wars - The Force)</PJ_ForceGhost_Apprentice.description>
+  <!-- EN: Force Ghost (Master) -->
+  <PJ_ForceGhost_Master.label>Force Ghost (Master)</PJ_ForceGhost_Master.label>
+  <!-- EN: Summon a ghost of ages past to aid you for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceGhost_Master.description>Summon a ghost of ages past to aid you for a short time.
+
+(Star Wars - The Force)</PJ_ForceGhost_Master.description>
+  <!-- EN: Heal Other (Adept) -->
+  <PJ_ForceHealingOther_Adept.label>Heal Other (Adept)</PJ_ForceHealingOther_Adept.label>
+  <!-- EN: Miraculously heals the target.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingOther_Adept.description>Miraculously heals the target.
+
+(Star Wars - The Force)</PJ_ForceHealingOther_Adept.description>
+  <!-- EN: Heal Other -->
+  <PJ_ForceHealingOther_Apprentice.label>Heal Other</PJ_ForceHealingOther_Apprentice.label>
+  <!-- EN: Miraculously heals the target.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingOther_Apprentice.description>Miraculously heals the target.
+
+(Star Wars - The Force)</PJ_ForceHealingOther_Apprentice.description>
+  <!-- EN: Heal Other (Master) -->
+  <PJ_ForceHealingOther_Master.label>Heal Other (Master)</PJ_ForceHealingOther_Master.label>
+  <!-- EN: Miraculously heals the target.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingOther_Master.description>Miraculously heals the target.
+
+(Star Wars - The Force)</PJ_ForceHealingOther_Master.description>
+  <!-- EN: Heal Self (Adept) -->
+  <PJ_ForceHealingSelf_Adept.label>Heal Self (Adept)</PJ_ForceHealingSelf_Adept.label>
+  <!-- EN: Miraculously heal the caster.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingSelf_Adept.description>Miraculously heal the caster.
+
+(Star Wars - The Force)</PJ_ForceHealingSelf_Adept.description>
+  <!-- EN: Heal Self -->
+  <PJ_ForceHealingSelf_Apprentice.label>Heal Self</PJ_ForceHealingSelf_Apprentice.label>
+  <!-- EN: Miraculously heal the caster.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingSelf_Apprentice.description>Miraculously heal the caster.
+
+(Star Wars - The Force)</PJ_ForceHealingSelf_Apprentice.description>
+  <!-- EN: Heal Self (Master) -->
+  <PJ_ForceHealingSelf_Master.label>Heal Self (Master)</PJ_ForceHealingSelf_Master.label>
+  <!-- EN: Miraculously heal the caster.\n\n(Star Wars - The Force) -->
+  <PJ_ForceHealingSelf_Master.description>Miraculously heal the caster.
+
+(Star Wars - The Force)</PJ_ForceHealingSelf_Master.description>
+  <!-- EN: Mind Trick (Adept) -->
+  <PJ_MindTrick_Adept.label>Mind Trick (Adept)</PJ_MindTrick_Adept.label>
+  <!-- EN: Use the force to influence the weak minded, causing them to wander aimlessly.\n\n(Star Wars - The Force) -->
+  <PJ_MindTrick_Adept.description>Use the force to influence the weak minded, causing them to wander aimlessly.
+
+(Star Wars - The Force)</PJ_MindTrick_Adept.description>
+  <!-- EN: Mind Trick -->
+  <PJ_MindTrick_Apprentice.label>Mind Trick</PJ_MindTrick_Apprentice.label>
+  <!-- EN: Use the force to influence the weak minded, causing them to wander aimlessly.\n\n(Star Wars - The Force) -->
+  <PJ_MindTrick_Apprentice.description>Use the force to influence the weak minded, causing them to wander aimlessly.
+
+(Star Wars - The Force)</PJ_MindTrick_Apprentice.description>
+  <!-- EN: Mind Trick (Master) -->
+  <PJ_MindTrick_Master.label>Mind Trick (Master)</PJ_MindTrick_Master.label>
+  <!-- EN: Use the force to influence the weak minded, causing them to wander aimlessly.\n\n(Star Wars - The Force) -->
+  <PJ_MindTrick_Master.description>Use the force to influence the weak minded, causing them to wander aimlessly.
+
+(Star Wars - The Force)</PJ_MindTrick_Master.description>
+</LanguageData>

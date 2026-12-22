@@ -6,4 +6,75 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="ProjectJedi/ProjectJedi.csproj" />
+  <Folder Name="/XML/1.7/Defs/ThoughtDefs/">
+    <File Path="../1.7/Defs/ThoughtDefs/Thoughts_ForceEffects.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/DamageDefs/">
+    <File Path="../1.7/Defs/DamageDefs/AbilityUser_Damages.xml" />
+    <File Path="../1.7/Defs/DamageDefs/PJ_ForcePowerDamages.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TraitDefs/">
+    <File Path="../1.7/Defs/TraitDefs/PJ_Traits.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ForcePoolDefs/">
+    <File Path="../1.7/Defs/ForcePoolDefs/PJ_ForcePool.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs_Force/">
+    <File Path="../1.7/Defs/SoundDefs_Force/PJ_SoundsForce.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ForceGhost_Test/">
+    <File Path="../1.7/Defs/ForceGhost_Test/GhostLifestages.xml" />
+    <File Path="../1.7/Defs/ForceGhost_Test/PJ_WeaponGhost.xml" />
+    <File Path="../1.7/Defs/ForceGhost_Test/Races_FGhost.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThinkTrees/">
+    <File Path="../1.7/Defs/ThinkTrees/PJ_ForceGhostAI.xml" />
+    <File Path="../1.7/Defs/ThinkTrees/PJ_SubTrees.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Hediffs/">
+    <File Path="../1.7/Defs/Hediffs/Hediffs_FCHoke.xml" />
+    <File Path="../1.7/Defs/Hediffs/Hediffs_PJ_ChokeCrush.xml" />
+    <File Path="../1.7/Defs/Hediffs/Hediffs_PJ_Force.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Furniture/">
+    <File Path="../1.7/Defs/ThingDefs_Furniture/PJ_Furniture.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/" />
+  <Folder Name="/XML/Languages/English/" />
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/PJ_English.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Misc/">
+    <File Path="../1.7/Defs/ThingDefs_Misc/Apparel_JHoods.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Misc/Apparel_JRobes.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/AbilityDefs/">
+    <File Path="../1.7/Defs/AbilityDefs/Abilities_Base.xml" />
+    <File Path="../1.7/Defs/AbilityDefs/PJ_ForcePowers_Dark.xml" />
+    <File Path="../1.7/Defs/AbilityDefs/PJ_ForcePowers_Gray.xml" />
+    <File Path="../1.7/Defs/AbilityDefs/PJ_ForcePowers_Light.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/FactionDefs/">
+    <File Path="../1.7/Defs/FactionDefs/Factions_Hidden.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/AbilityUser_Jobs.xml" />
+    <File Path="../1.7/Defs/JobDefs/PJ_ForceJobs.xml" />
+  </Folder>
+  <Folder Name="/XML/" />
+  <Folder Name="/XML/1.7/" />
+  <Folder Name="/XML/1.7/Defs/" />
+  <Folder Name="/XML/1.7/Defs/AbilityAIDefs/">
+    <File Path="../1.7/Defs/AbilityAIDefs/AbilityUserAI_StarWars.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Tutor/">
+    <File Path="../1.7/Defs/Tutor/PJ_Tutor.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Traits_Patch.xml" />
+  </Folder>
+  <Project Path="StarWarsShared/StarWarsShared.csproj" />
 </Solution>

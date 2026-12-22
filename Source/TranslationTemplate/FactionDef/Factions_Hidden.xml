@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Ghost -->
+  <PJ_GhostFaction.label>Force Ghost</PJ_GhostFaction.label>
+  <!-- EN: Former jedi masters who have become one with the force, yet retained their persona.\n\n(Star Wars - The Force) -->
+  <PJ_GhostFaction.description>Former jedi masters who have become one with the force, yet retained their persona.
+
+(Star Wars - The Force)</PJ_GhostFaction.description>
+  <!-- EN: Force ghosts -->
+  <PJ_GhostFaction.fixedName>Force ghosts</PJ_GhostFaction.fixedName>
+  <!-- EN: leader -->
+  <PJ_GhostFaction.leaderTitle>leader</PJ_GhostFaction.leaderTitle>
+  <!-- EN: member -->
+  <PJ_GhostFaction.pawnSingular>member</PJ_GhostFaction.pawnSingular>
+  <!-- EN: Force ghosts -->
+  <PJ_GhostFaction.pawnsPlural>Force ghosts</PJ_GhostFaction.pawnsPlural>
+</LanguageData>

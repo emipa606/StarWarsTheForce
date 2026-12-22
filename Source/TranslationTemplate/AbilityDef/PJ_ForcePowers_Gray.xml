@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Pull (Adept) -->
+  <PJ_ForcePull_Adept.label>Force Pull (Adept)</PJ_ForcePull_Adept.label>
+  <!-- EN: Level 1: Pulls ground objects (not people or animals) towards the caster.\nLevel 2: Pulls and equips weapons and apparel automatically.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePull_Adept.description>Level 1: Pulls ground objects (not people or animals) towards the caster.
+Level 2: Pulls and equips weapons and apparel automatically.
+
+(Star Wars - The Force)</PJ_ForcePull_Adept.description>
+  <!-- EN: Force Pull -->
+  <PJ_ForcePull_Apprentice.label>Force Pull</PJ_ForcePull_Apprentice.label>
+  <!-- EN: Level 1: Pulls ground objects (not people or animals) towards the caster.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePull_Apprentice.description>Level 1: Pulls ground objects (not people or animals) towards the caster.
+
+(Star Wars - The Force)</PJ_ForcePull_Apprentice.description>
+  <!-- EN: Force Pull (Master) -->
+  <PJ_ForcePull_Master.label>Force Pull (Master)</PJ_ForcePull_Master.label>
+  <!-- EN: Level 1: Pulls ground objects  (not people or animals) towards the caster.\nLevel 2: Pulls and equips weapons and apparel automatically.\nLevel 3: Can now pull weapons out of the hands of others. If unarmed, force pull now pulls people or animals towards the force wielder.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePull_Master.description>Level 1: Pulls ground objects  (not people or animals) towards the caster.
+Level 2: Pulls and equips weapons and apparel automatically.
+Level 3: Can now pull weapons out of the hands of others. If unarmed, force pull now pulls people or animals towards the force wielder.
+
+(Star Wars - The Force)</PJ_ForcePull_Master.description>
+  <!-- EN: Force Push (Adept) -->
+  <PJ_ForcePush_Adept.label>Force Push (Adept)</PJ_ForcePush_Adept.label>
+  <!-- EN: Level 1: Pushes characters away by 8 tiles.\nLevel 2: Pushes 10 tiles and stuns the target.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePush_Adept.description>Level 1: Pushes characters away by 8 tiles.
+Level 2: Pushes 10 tiles and stuns the target.
+
+(Star Wars - The Force)</PJ_ForcePush_Adept.description>
+  <!-- EN: Force Push -->
+  <PJ_ForcePush_Apprentice.label>Force Push</PJ_ForcePush_Apprentice.label>
+  <!-- EN: Level 1: Pushes characters away by 8 tiles.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePush_Apprentice.description>Level 1: Pushes characters away by 8 tiles.
+
+(Star Wars - The Force)</PJ_ForcePush_Apprentice.description>
+  <!-- EN: Force Push (Master) -->
+  <PJ_ForcePush_Master.label>Force Push (Master)</PJ_ForcePush_Master.label>
+  <!-- EN: Level 1: Pushes characters away by 8 tiles.\nLevel 2: Pushes 10 tiles and stuns the target.\nLevel 3: Pushes 12 tiles, stuns the target, and adds impact damage against walls.\n\n(Star Wars - The Force) -->
+  <PJ_ForcePush_Master.description>Level 1: Pushes characters away by 8 tiles.
+Level 2: Pushes 10 tiles and stuns the target.
+Level 3: Pushes 12 tiles, stuns the target, and adds impact damage against walls.
+
+(Star Wars - The Force)</PJ_ForcePush_Master.description>
+  <!-- EN: Force Speed (Adept) -->
+  <PJ_ForceSpeed_Adept.label>Force Speed (Adept)</PJ_ForceSpeed_Adept.label>
+  <!-- EN: Increases the running speed of the caster for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceSpeed_Adept.description>Increases the running speed of the caster for a short time.
+
+(Star Wars - The Force)</PJ_ForceSpeed_Adept.description>
+  <!-- EN: Force Speed -->
+  <PJ_ForceSpeed_Apprentice.label>Force Speed</PJ_ForceSpeed_Apprentice.label>
+  <!-- EN: Increases the running speed of the caster for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceSpeed_Apprentice.description>Increases the running speed of the caster for a short time.
+
+(Star Wars - The Force)</PJ_ForceSpeed_Apprentice.description>
+  <!-- EN: Force Speed (Master) -->
+  <PJ_ForceSpeed_Master.label>Force Speed (Master)</PJ_ForceSpeed_Master.label>
+  <!-- EN: Increases the running speed of the caster for a short time.\n\n(Star Wars - The Force) -->
+  <PJ_ForceSpeed_Master.description>Increases the running speed of the caster for a short time.
+
+(Star Wars - The Force)</PJ_ForceSpeed_Master.description>
+</LanguageData>

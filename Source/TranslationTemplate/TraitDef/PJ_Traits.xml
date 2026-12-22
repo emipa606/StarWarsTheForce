@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Sensitive -->
+  <PJ_ForceSensitive.degreeDatas.Force_Sensitive.label>Force Sensitive</PJ_ForceSensitive.degreeDatas.Force_Sensitive.label>
+  <!-- EN: [PAWN_nameDef] has the ability to feel the force that surrounds us.\n\n(Star Wars - The Force) -->
+  <PJ_ForceSensitive.degreeDatas.Force_Sensitive.description>[PAWN_nameDef] has the ability to feel the force that surrounds us.
+
+(Star Wars - The Force)</PJ_ForceSensitive.degreeDatas.Force_Sensitive.description>
+  <!-- EN: Force Apprentice -->
+  <PJ_ForceSensitive.degreeDatas.Force_Apprentice.label>Force Apprentice</PJ_ForceSensitive.degreeDatas.Force_Apprentice.label>
+  <!-- EN: [PAWN_nameDef] has begun to control the force, but requires further training and guidance.\n\n(Star Wars - The Force) -->
+  <PJ_ForceSensitive.degreeDatas.Force_Apprentice.description>[PAWN_nameDef] has begun to control the force, but requires further training and guidance.
+
+(Star Wars - The Force)</PJ_ForceSensitive.degreeDatas.Force_Apprentice.description>
+  <!-- EN: Gray Padawan -->
+  <PJ_GrayTrait.degreeDatas.Gray_Padawan.label>Gray Padawan</PJ_GrayTrait.degreeDatas.Gray_Padawan.label>
+  <!-- EN: [PAWN_nameDef] is exploring the balance of the Force.\n\n(Star Wars - The Force) -->
+  <PJ_GrayTrait.degreeDatas.Gray_Padawan.description>[PAWN_nameDef] is exploring the balance of the Force.
+
+(Star Wars - The Force)</PJ_GrayTrait.degreeDatas.Gray_Padawan.description>
+  <!-- EN: Gray Jedi -->
+  <PJ_GrayTrait.degreeDatas.Gray_Jedi.label>Gray Jedi</PJ_GrayTrait.degreeDatas.Gray_Jedi.label>
+  <!-- EN: [PAWN_nameDef] is devoted to maintaining the balance of the Force.\n\n(Star Wars - The Force) -->
+  <PJ_GrayTrait.degreeDatas.Gray_Jedi.description>[PAWN_nameDef] is devoted to maintaining the balance of the Force.
+
+(Star Wars - The Force)</PJ_GrayTrait.degreeDatas.Gray_Jedi.description>
+  <!-- EN: Gray Master -->
+  <PJ_GrayTrait.degreeDatas.Gray_Master.label>Gray Master</PJ_GrayTrait.degreeDatas.Gray_Master.label>
+  <!-- EN: [PAWN_nameDef] is a master Jedi, devoted to the 'living Force'.\n\n(Star Wars - The Force) -->
+  <PJ_GrayTrait.degreeDatas.Gray_Master.description>[PAWN_nameDef] is a master Jedi, devoted to the 'living Force'.
+
+(Star Wars - The Force)</PJ_GrayTrait.degreeDatas.Gray_Master.description>
+  <!-- EN: Gray Sage -->
+  <PJ_GrayTrait.degreeDatas.Gray_Sage.label>Gray Sage</PJ_GrayTrait.degreeDatas.Gray_Sage.label>
+  <!-- EN: [PAWN_nameDef] is attuned to the Living Force. [PAWN_pronoun] sees HIMself as an extension of it's will.\n\n(Star Wars - The Force) -->
+  <PJ_GrayTrait.degreeDatas.Gray_Sage.description>[PAWN_nameDef] is attuned to the Living Force. [PAWN_pronoun] sees HIMself as an extension of it's will.
+
+(Star Wars - The Force)</PJ_GrayTrait.degreeDatas.Gray_Sage.description>
+  <!-- EN: Jedi -->
+  <PJ_JediTrait.degreeDatas.Jedi.label>Jedi</PJ_JediTrait.degreeDatas.Jedi.label>
+  <!-- EN: [PAWN_nameDef] Has begun the journey to becoming a Jedi Knight.\n\n(Star Wars - The Force) -->
+  <PJ_JediTrait.degreeDatas.Jedi.description>[PAWN_nameDef] Has begun the journey to becoming a Jedi Knight.
+
+(Star Wars - The Force)</PJ_JediTrait.degreeDatas.Jedi.description>
+  <!-- EN: Jedi Knight -->
+  <PJ_JediTrait.degreeDatas.Jedi_Knight.label>Jedi Knight</PJ_JediTrait.degreeDatas.Jedi_Knight.label>
+  <!-- EN: [PAWN_nameDef] has attained the rank of Knight of the Jedi Order.\n\n(Star Wars - The Force) -->
+  <PJ_JediTrait.degreeDatas.Jedi_Knight.description>[PAWN_nameDef] has attained the rank of Knight of the Jedi Order.
+
+(Star Wars - The Force)</PJ_JediTrait.degreeDatas.Jedi_Knight.description>
+  <!-- EN: Jedi Master -->
+  <PJ_JediTrait.degreeDatas.Jedi_Master.label>Jedi Master</PJ_JediTrait.degreeDatas.Jedi_Master.label>
+  <!-- EN: [PAWN_nameDef] is among the most respected of the Jedi Order, a true Master.\n\n(Star Wars - The Force) -->
+  <PJ_JediTrait.degreeDatas.Jedi_Master.description>[PAWN_nameDef] is among the most respected of the Jedi Order, a true Master.
+
+(Star Wars - The Force)</PJ_JediTrait.degreeDatas.Jedi_Master.description>
+  <!-- EN: Jedi Consular -->
+  <PJ_JediTrait.degreeDatas.Jedi_Consular.label>Jedi Consular</PJ_JediTrait.degreeDatas.Jedi_Consular.label>
+  <!-- EN: [PAWN_nameDef] is ranked among the elite Jedi, those who are fit to serve on the Council.\n\n(Star Wars - The Force) -->
+  <PJ_JediTrait.degreeDatas.Jedi_Consular.description>[PAWN_nameDef] is ranked among the elite Jedi, those who are fit to serve on the Council.
+
+(Star Wars - The Force)</PJ_JediTrait.degreeDatas.Jedi_Consular.description>
+  <!-- EN: Sith -->
+  <PJ_SithTrait.degreeDatas.Sith.label>Sith</PJ_SithTrait.degreeDatas.Sith.label>
+  <!-- EN: [PAWN_nameDef] Has begun the journey to the Dark side of the force.\n\n(Star Wars - The Force) -->
+  <PJ_SithTrait.degreeDatas.Sith.description>[PAWN_nameDef] Has begun the journey to the Dark side of the force.
+
+(Star Wars - The Force)</PJ_SithTrait.degreeDatas.Sith.description>
+  <!-- EN: Sith Inquisitor -->
+  <PJ_SithTrait.degreeDatas.Sith_Inquisitor.label>Sith Inquisitor</PJ_SithTrait.degreeDatas.Sith_Inquisitor.label>
+  <!-- EN: [PAWN_nameDef] is devoted to the dark side, spreading terror and flaring passions in their wake.\n\n(Star Wars - The Force) -->
+  <PJ_SithTrait.degreeDatas.Sith_Inquisitor.description>[PAWN_nameDef] is devoted to the dark side, spreading terror and flaring passions in their wake.
+
+(Star Wars - The Force)</PJ_SithTrait.degreeDatas.Sith_Inquisitor.description>
+  <!-- EN: Sith Lord -->
+  <PJ_SithTrait.degreeDatas.Sith_Lord.label>Sith Lord</PJ_SithTrait.degreeDatas.Sith_Lord.label>
+  <!-- EN: [PAWN_nameDef] is among the most feared in the galaxy, the Dark Lords of the Sith.\n\n(Star Wars - The Force) -->
+  <PJ_SithTrait.degreeDatas.Sith_Lord.description>[PAWN_nameDef] is among the most feared in the galaxy, the Dark Lords of the Sith.
+
+(Star Wars - The Force)</PJ_SithTrait.degreeDatas.Sith_Lord.description>
+  <!-- EN: Sith Master -->
+  <PJ_SithTrait.degreeDatas.Sith_Master.label>Sith Master</PJ_SithTrait.degreeDatas.Sith_Master.label>
+  <!-- EN: [PAWN_nameDef] is attuned to the dark side of the force, able to tap near-limitless power.\n\n(Star Wars - The Force) -->
+  <PJ_SithTrait.degreeDatas.Sith_Master.description>[PAWN_nameDef] is attuned to the dark side of the force, able to tap near-limitless power.
+
+(Star Wars - The Force)</PJ_SithTrait.degreeDatas.Sith_Master.description>
+</LanguageData>

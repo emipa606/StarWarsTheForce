@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
-using AbilityUser;
 using HarmonyLib;
 using RimWorld;
+using StarWarsShared.AbilityUser;
 using SWSaber;
 using Verse;
 using Verse.Sound;
@@ -26,53 +26,29 @@ public class PawnGhost : PawnSummoned
 
     private void weaponSetup()
     {
-        // Only equip a lightsaber if SW Sabers is on
-        ///////////////////////////////////////////////////////////////////////////////////
+        if (DefDatabase<ThingDef>.GetNamedSilentFail("SWSaber_Lightsaber") is not { } saberDef)
         {
-            try
-            {
-                ((Action)(() =>
-                {
-                    if (AccessTools.Method(typeof(Utility), nameof(Utility.CrystalSlotter)) == null)
-                    {
-                        return;
-                    }
-
-                    if (DefDatabase<ThingDef>.GetNamedSilentFail("SWSaber_Lightsaber") is not { } saberDef)
-                    {
-                        return;
-                    }
-
-                    //Equip a standard lightsaber
-                    var saberToEquip =
-                        (ThingWithComps)GenSpawn.Spawn(ThingMaker.MakeThing(saberDef, ThingDefOf.Steel),
-                            Position, MapHeld);
-                    saberToEquip.DeSpawn();
-                    equipment.MakeRoomFor(saberToEquip);
-                    equipment.AddEquipment(saberToEquip);
-                    saberToEquip.def.soundInteract?.PlayOneShot(new TargetInfo(Position, Map));
-
-                    //Equip a random 'good jedi' crystals
-                    var lightsaberEffect = saberToEquip.TryGetComp<CompLightsaberActivatableEffect>();
-                    var crystalSlot = saberToEquip.GetComp<CompCrystalSlotLoadable>();
-                    var randomCrystals = new List<string>
-                    {
-                        "PJ_KyberCrystal",
-                        "PJ_KyberCrystalBlue",
-                        "PJ_KyberCrystalCyan"
-                    };
-                    var crystalThing =
-                        (ThingWithComps)ThingMaker.MakeThing(ThingDef.Named(randomCrystals.RandomElement()));
-                    Utility.CrystalSlotter(crystalSlot, lightsaberEffect, crystalThing);
-                })).Invoke();
-            }
-#pragma warning disable 168
-            catch (TypeLoadException ex)
-            {
-                /*////Log.Message(ex.ToString());*/
-            }
-#pragma warning restore 168
+            return;
         }
+
+        var saberToEquip =
+            (ThingWithComps)GenSpawn.Spawn(ThingMaker.MakeThing(saberDef, ThingDefOf.Steel), Position, MapHeld);
+        saberToEquip.DeSpawn();
+        equipment.MakeRoomFor(saberToEquip);
+        equipment.AddEquipment(saberToEquip);
+        saberToEquip.def.soundInteract?.PlayOneShot(new TargetInfo(Position, Map));
+
+        var lightsaberEffect = saberToEquip.TryGetComp<CompLightsaberActivatableEffect>();
+        var crystalSlot = saberToEquip.GetComp<CompCrystalSlotLoadable>();
+        var randomCrystals = new List<string>
+        {
+            "PJ_KyberCrystal",
+            "PJ_KyberCrystalBlue",
+            "PJ_KyberCrystalCyan"
+        };
+        var crystalThing =
+            (ThingWithComps)ThingMaker.MakeThing(ThingDef.Named(randomCrystals.RandomElement()));
+        Utility.CrystalSlotter(crystalSlot, lightsaberEffect, crystalThing);
     }
 
     private void powersSetup()
@@ -81,11 +57,11 @@ public class PawnGhost : PawnSummoned
         if (forcePowers == null)
         {
             var thingComp = (ThingComp)Activator.CreateInstance(typeof(CompForceUser));
-            thingComp.parent = this;
+            thingComp?.parent = this;
             var comps = AccessTools.Field(typeof(ThingWithComps), "comps").GetValue(this);
             ((List<ThingComp>)comps)?.Add(thingComp);
 
-            thingComp.Initialize(null);
+            thingComp?.Initialize(null);
         }
 
         forcePowers = GetComp<CompForceUser>();
@@ -125,7 +101,7 @@ public class PawnGhost : PawnSummoned
 
         foreach (var fac in Find.FactionManager.AllFactions)
         {
-            var unused = fac.HostileTo(Faction.OfPlayerSilentFail);
+            _ = fac.HostileTo(Faction.OfPlayerSilentFail);
             ghostFaction.SetRelationDirect(fac, FactionRelationKind.Hostile);
         }
     }

@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+	<TargetFramework>net10.0</TargetFramework>
+	<RootNamespace>StarWarsShared</RootNamespace>
+	<AssemblyName>StarWarsShared</AssemblyName>
+	<LangVersion>latest</LangVersion>
+	<DebugType>None</DebugType>
+	<GenerateDependencyFile>false</GenerateDependencyFile>
+	<!-- All three mods ship this same binary. Keep assembly identity stable for load-order independence.
+		 AbilityUserMod installs all shared patches once. Weapon adapters retain legacy public types
+		 and save keys; Compatibility migrates JecsTools class names and jobs without resetting progress. -->
+	<AssemblyVersion>1.7.0.0</AssemblyVersion>
+	<Deterministic>true</Deterministic>
+	<EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+	<Compile Include="AbilityUser\**\*.cs" />
+	<Compile Include="AbilityUserAI\**\*.cs" />
+	<Compile Include="Compatibility\**\*.cs" />
+	<Compile Include="Weapons\**\*.cs" />
+	<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" ExcludeAssets="runtime" />
+	<PackageReference Include="Lib.Harmony" Version="3.0.0-rc.11" ExcludeAssets="runtime" />
+	<None Update="LICENSE.JecsTools.txt" CopyToOutputDirectory="PreserveNewest" />
+	<None Update="Weapons\Factions\LICENSE.txt" TargetPath="LICENSE.Factions.txt" CopyToOutputDirectory="PreserveNewest" />
+	<None Update="Weapons\Lightsabers\LICENSE.txt" TargetPath="LICENSE.Lightsabers.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

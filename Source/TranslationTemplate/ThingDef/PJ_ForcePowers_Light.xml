@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force Ghost -->
+  <PForceGhost.label>Force Ghost</PForceGhost.label>
+  <!-- EN: force defense -->
+  <PJ_PForceDefense.label>force defense</PJ_PForceDefense.label>
+  <!-- EN: force healing -->
+  <PJ_PForceHeal.label>force healing</PJ_PForceHeal.label>
+  <!-- EN: Mind trick -->
+  <PMindTrick.label>Mind trick</PMindTrick.label>
+</LanguageData>

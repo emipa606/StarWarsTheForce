@@ -1,6 +1,6 @@
-﻿using AbilityUser;
-using HarmonyLib;
+﻿using HarmonyLib;
 using RimWorld;
+using StarWarsShared.AbilityUser;
 using UnityEngine;
 using Verse;
 using Verse.Sound;

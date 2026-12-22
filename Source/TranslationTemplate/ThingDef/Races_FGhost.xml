@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Force ghost -->
+  <PJ_ForceGhostR.label>Force ghost</PJ_ForceGhostR.label>
+  <!-- EN: A force ghost\n\n(Star Wars - The Force) -->
+  <PJ_ForceGhostR.description>A force ghost
+
+(Star Wars - The Force)</PJ_ForceGhostR.description>
+  <!-- EN: ectoplasm -->
+  <PJ_ForceGhostR.race.meatLabel>ectoplasm</PJ_ForceGhostR.race.meatLabel>
+</LanguageData>

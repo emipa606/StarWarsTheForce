@@ -1,6 +1,6 @@
 ﻿using System.Text;
-using AbilityUser;
 using RimWorld;
+using StarWarsShared.AbilityUser;
 using UnityEngine;
 using Verse;
 

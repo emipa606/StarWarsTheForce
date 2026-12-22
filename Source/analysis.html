@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Star Wars - The Force (Continued) analysis</title>
+</head>
+<body>
+<h1>Star Wars - The Force (Continued) analysis</h1>
+<h3 id="quick-wins">Quick Wins</h3>
+<ol>
+<li><p><strong>Priority:</strong> High<br />
+<strong>Title:</strong> Force Meditation Pad Float Menu Option<br />
+<strong>Implementation Idea:</strong> Ensure the <code>FloatMenuOption</code> in <code>Building_ForceMeditationPad</code> is correctly linked to the <code>meditate</code> action and that the <code>GetFloatMenuOptions</code> method properly checks for conditions before adding the option.<br />
+<strong>Confidence:</strong> High<br />
+<strong>Source:</strong> Trello card</p>
+</li>
+<li><p><strong>Priority:</strong> Medium<br />
+<strong>Title:</strong> Force Ability Point Description<br />
+<strong>Implementation Idea:</strong> Verify that the <code>GetPointDesc</code> method in <code>ForceAbilityDef</code> returns a valid description for the force ability points, avoiding any null or empty string issues.<br />
+<strong>Confidence:</strong> Medium<br />
+<strong>Source:</strong> Trello card</p>
+</li>
+</ol>
+<h3 id="semantic-summary-suggestions-no-trello-cards">Semantic-summary suggestions (no Trello cards)</h3>
+<ol>
+<li><p><strong>Priority:</strong> Medium<br />
+<strong>Title:</strong> ThinkNode_ModNeedPercentageAbove DeepCopy<br />
+<strong>Implementation Idea:</strong> Ensure the <code>DeepCopy</code> method in <code>ThinkNode_ModNeedPercentageAbove</code> correctly copies all necessary properties to avoid any potential bugs related to state inconsistency.<br />
+<strong>Confidence:</strong> Medium<br />
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+</li>
+<li><p><strong>Priority:</strong> Medium<br />
+<strong>Title:</strong> JobGiver_ForceMeditation TryGiveJob<br />
+<strong>Implementation Idea:</strong> Check that the <code>TryGiveJob</code> method in <code>JobGiver_ForceMeditation</code> properly handles cases where the meditation location cannot be resolved and ensures that the job is only given when appropriate.<br />
+<strong>Confidence:</strong> Medium<br />
+<strong>Source:</strong> Semantic summary (no Trello card)</p>
+</li>
+</ol>
+<h3 id="deferred-work">Deferred Work</h3>
+<ol>
+<li><p><strong>Priority:</strong> Low<br />
+<strong>Title:</strong> AI Job Prioritization<br />
+<strong>Implementation Idea:</strong> Review the <code>GetPriority</code> method in <code>JobGiver_ForceMeditation</code> to ensure it correctly prioritizes jobs based on the current needs and conditions of the colonist. This may involve more complex logic and testing.<br />
+<strong>Confidence:</strong> Low<br />
+<strong>Source:</strong> Trello card</p>
+</li>
+<li><p><strong>Priority:</strong> Low<br />
+<strong>Title:</strong> Force Alignment Type<br />
+<strong>Implementation Idea:</strong> Investigate the <code>ForceAlignmentType</code> class to ensure it correctly represents the different force alignments and that any associated logic is robust and error-free. This may require more extensive testing and review.<br />
+<strong>Confidence:</strong> Low<br />
+<strong>Source:</strong> Trello card</p>
+</li>
+</ol>
+
+</body>
+</html>

@@ -122,24 +122,19 @@ public class FlyingObject : ThingWithComps
 
     protected override void DrawAt(Vector3 drawLoc, bool flip = false)
     {
-        if (flyingThing == null)
+        switch (flyingThing)
         {
-            return;
-        }
-
-        if (flyingThing is Pawn)
-        {
-            if (!DrawPos.ToIntVec3().IsValid)
-            {
+            case null:
+            case Pawn when !DrawPos.ToIntVec3().IsValid:
                 return;
+            case Pawn thing:
+            {
+                thing.DrawNowAt(DrawPos);
+                break;
             }
-
-            var pawn = flyingThing as Pawn;
-            pawn?.DrawNowAt(DrawPos);
-        }
-        else
-        {
-            Graphics.DrawMesh(MeshPool.plane10, DrawPos, ExactRotation, flyingThing.def.DrawMatSingle, 0);
+            default:
+                Graphics.DrawMesh(MeshPool.plane10, DrawPos, ExactRotation, flyingThing.def.DrawMatSingle, 0);
+                break;
         }
 
         Comps_PostDraw();

@@ -1,5 +1,5 @@
-﻿using AbilityUser;
-using RimWorld;
+﻿using RimWorld;
+using StarWarsShared.AbilityUser;
 using Verse;
 
 namespace ProjectJedi;

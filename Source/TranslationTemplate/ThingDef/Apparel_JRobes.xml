@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <!-- EN: Jedi garb -->
+  <PJ_InnerRobes.label>Jedi garb</PJ_InnerRobes.label>
+  <!-- EN: The simple tunic worn by Jedi\n\n(Star Wars - The Force) -->
+  <PJ_InnerRobes.description>The simple tunic worn by Jedi
+
+(Star Wars - The Force)</PJ_InnerRobes.description>
+  <!-- EN: Jedi Robe -->
+  <PJ_Jedi_Robe.label>Jedi Robe</PJ_Jedi_Robe.label>
+  <!-- EN: A Jedi's Robes\n\n(Star Wars - The Force) -->
+  <PJ_Jedi_Robe.description>A Jedi's Robes
+
+(Star Wars - The Force)</PJ_Jedi_Robe.description>
+  <!-- EN: Sith robes -->
+  <PJ_Sith_Robe.label>Sith robes</PJ_Sith_Robe.label>
+  <!-- EN: A Dark Side version of Jedi Robes\n\n(Star Wars - The Force) -->
+  <PJ_Sith_Robe.description>A Dark Side version of Jedi Robes
+
+(Star Wars - The Force)</PJ_Sith_Robe.description>
+</LanguageData>
