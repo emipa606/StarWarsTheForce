@@ -9,38 +9,31 @@
   </supportedVersions>
   <modDependencies>
     <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-    </li>
-    <li>
       <packageId>jecrell.jecstools</packageId>
       <displayName>JecsTools</displayName>
       <steamWorkshopUrl>steam://url/CommunityFilePage/3524247750</steamWorkshopUrl>
     </li>
   </modDependencies>
   <loadAfter>
-    <li>brrainz.harmony</li>
     <li>jecrell.jecstools</li>
   </loadAfter>
-  <description>[img]https://i.imgur.com/buuPQel.png[/img]
+  <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Xen and Jecrells mod https://steamcommunity.com/sharedfiles/filedetails/?id=918226861
 
 [b]RimWorld 1.6 added improved support for [url=https://github.com/emipa606/AssetBuilder/blob/main/README.md]Asset Bundles[/url] but to be able to use these the previous versions will not be included in this release.[/b].
 
-[img]https://i.imgur.com/pufA0kM.png[/img]
+[img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
-    [tr][td][url=https://dsc.gg/mlie][img]https://i.imgur.com/zdzzBrc.png[/img][/url][/td] [td][url=https://github.com/emipa606/StarWarsTheForce][img]https://i.imgur.com/kTkpTOE.png[/img][/url][/td]
+    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/StarWarsTheForce][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
-        [td][img]https://i.imgur.com/WjDSfUn.png[/img][/td]
-        [td][img]https://i.imgur.com/Be8E2qJ.png[/img][/td]
+        [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
+        [td][img]https://img.litet.net/logos/RemoveMayWork.png[/img][/td]
     [/tr]
 [/table]
 	
-[img]https://i.imgur.com/Z4GOv8H.png[/img]
+[img]https://img.litet.net/logos/OriginalDescription.png[/img]
 [h1]***This mod is no longer being updated. Permission is granted to all modders to remix, recreate, and reuse. Everything I have created is yours. May it serve you well. ***[/h1]
 
 [h1]Adds RPG-leveling, alignment, and force powers to RimWorld.[/h1]
@@ -83,21 +76,22 @@ Jedi Master Ailan, Shane Malley, Dakota Pohlman, Falloutmonk, Slick Liquid, Thom
 [*]Step away from the medicine - Characters can't be tended after force heal.
 [*]Hand me that brick - Errors
 [*]Camping - Errors]
-[*]Leadership &amp;amp; Teachers - Makes Force XP go up too quickly
+[*]Leadership and Teachers - Makes Force XP go up too quickly
 [*]Cleaning area - Errors
 [/list]
 
-[img]https://i.imgur.com/PwoNOj4.png[/img]
+[img]https://img.litet.net/logos/ReportingIssues.png[/img]
 [list]
 [*] See if the error persists if you just have this mod and its requirements active.
 [*] If not, try adding your other mods until it happens again.
-[*] Post your error-log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url] or the standalone [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Uploader[/url] and command Ctrl+F12
+[*] Always post your log using the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2873415404]Log Uploader[/url]
 [*] For best support, please use the Discord-channel for error-reporting.
 [*] Do not report errors by making a discussion-thread, I get no notification of that.
 [*] If you have the solution for a problem, please post it to the GitHub repository.
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539405590][img]https://img.shields.io/github/v/release/emipa606/StarWarsTheForce?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  rpg,  leveling</description>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539405590][img]https://img.shields.io/github/v/release/emipa606/StarWarsTheForce?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  rpg,  leveling
+</description>
   <modVersion IgnoreIfNoMatchingField="True">1.6.3</modVersion>
 </ModMetaData>
