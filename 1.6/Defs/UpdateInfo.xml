@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<TabulaRasa.UpdateDef Abstract="true" Name="StarWarsTheForce_UpdateInfoBase">
+		<linkUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3539405590</linkUrl>
+		<banner>UpdateInfo/StarWarsTheForce</banner>
+	</TabulaRasa.UpdateDef>
+	<TabulaRasa.UpdateDef ParentName="StarWarsTheForce_UpdateInfoBase" MayRequire="neronix17.toolbox">
+		<defName>StarWarsTheForce_1_6_3</defName>
+		<date>2026/12/22</date>
+		<content>This mod has been re-released for the new version of the game. This version will remain but will not be updated further.</content>
+	</TabulaRasa.UpdateDef>
+</Defs>
+

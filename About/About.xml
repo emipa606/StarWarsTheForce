@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Star Wars - The Force (Continued)</name>
+  <name>[1.6] Star Wars - The Force (Continued)</name>
   <packageId>Mlie.StarWarsTheForce</packageId>
   <author>Xen and Jecrell</author>
   <url>https://github.com/emipa606/StarWarsTheForce</url>
@@ -20,12 +20,14 @@
   <description>[img]https://img.litet.net/logos/Info.png[/img]
 Update of Xen and Jecrells mod https://steamcommunity.com/sharedfiles/filedetails/?id=918226861
 
-[b]RimWorld 1.6 added improved support for [url=https://github.com/emipa606/AssetBuilder/blob/main/README.md]Asset Bundles[/url] but to be able to use these the previous versions will not be included in this release.[/b].
+[b]The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance[/b].
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the new version of this mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3861303855]here[/url].
+This version will not receive any further updates.
 
 [img]https://img.litet.net/logos/Notice.png[/img]
 
 [table]
-    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/StarWarsTheForce][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
+    [tr][td][url=https://discord.gg/h5TY6DA][img]https://img.litet.net/logos/Discord.png[/img][/url][/td] [td][url=https://github.com/emipa606/StarWarsTheForce/tree/assetbundles][img]https://img.litet.net/logos/Github.png[/img][/url][/td]
     [/tr]
     [tr]
         [td][img]https://img.litet.net/logos/SafeToAdd.png[/img][/td]
@@ -91,7 +93,6 @@ Jedi Master Ailan, Shane Malley, Dakota Pohlman, Falloutmonk, Slick Liquid, Thom
 [*] Use [url=https://github.com/RimSort/RimSort/releases/latest]RimSort[/url] to sort your mods
 [/list] 
 
-[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539405590][img]https://img.shields.io/github/v/release/emipa606/StarWarsTheForce?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | tags:  rpg,  leveling
-</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.6.3</modVersion>
+[url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3539405590][img]https://img.shields.io/github/v/release/emipa606/StarWarsTheForce?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | leveling, rpg</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.6.4</modVersion>
 </ModMetaData>
